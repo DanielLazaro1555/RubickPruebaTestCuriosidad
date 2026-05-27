@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Calculadora de Curiosidad - Rubick</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body
+        class="bg-slate-900 text-slate-200 flex items-center justify-center min-h-screen font-sans p-4"
+    >
+        <div
+            class="bg-slate-800 p-8 rounded-xl shadow-2xl border border-green-500/30 max-w-md w-full"
+        >
+            <h1 class="text-3xl font-bold text-green-400 mb-6 text-center">
+                Curiosidad
+                <span class="text-sm font-normal text-slate-400 block mt-1"
+                    >Habilidad Innata - Rubick</span
+                >
+            </h1>
+
+            <div class="space-y-4 mb-8">
+                <div>
+                    <label class="block text-sm font-semibold mb-2"
+                        >Nivel de Rubick (1-30)</label
+                    >
+                    <input
+                        type="number"
+                        id="input-nivel"
+                        value="11"
+                        min="1"
+                        max="30"
+                        class="w-full bg-slate-700 text-white rounded-lg p-3 outline-none focus:ring-2 focus:ring-green-500"
+                    />
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold mb-2"
+                        >Cargas por Muertes</label
+                    >
+                    <input
+                        type="number"
+                        id="input-cargas"
+                        value="2"
+                        min="0"
+                        class="w-full bg-slate-700 text-white rounded-lg p-3 outline-none focus:ring-2 focus:ring-green-500"
+                    />
+                </div>
+            </div>
+
+            <div
+                class="bg-slate-900 rounded-lg p-4 border border-slate-700 space-y-3"
+            >
+                <div
+                    class="flex justify-between items-center border-b border-slate-700 pb-2"
+                >
+                    <span class="text-slate-400">Cargas Totales:</span>
+                    <span id="res-totales" class="font-bold text-xl text-white"
+                        >13</span
+                    >
+                </div>
+                <div
+                    class="flex justify-between items-center border-b border-slate-700 pb-2"
+                >
+                    <span class="text-slate-400">Daño Base Extra:</span>
+                    <span id="res-dano" class="font-bold text-xl text-green-400"
+                        >+13</span
+                    >
+                </div>
+                <div
+                    class="flex justify-between items-center border-b border-slate-700 pb-2"
+                >
+                    <span class="text-slate-400">Duración de Efectos:</span>
+                    <span
+                        id="res-duracion"
+                        class="font-bold text-xl text-green-400"
+                        >3.9%</span
+                    >
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-400">AoE Adicional:</span>
+                    <span id="res-aoe" class="font-bold text-xl text-green-400"
+                        >+26</span
+                    >
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
